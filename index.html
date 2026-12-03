@@ -1,0 +1,137 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>For Angry Bird 💗</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <div class="background-glow"></div>
+  <div id="petals"></div>
+
+  <!-- PAGE 1: HEART UNLOCK -->
+  <section class="page active" id="page1">
+    <div class="luxury-card">
+      <p class="eyebrow">A SPECIAL SURPRISE</p>
+      <div class="gold-line"></div>
+
+      <h1 class="serif">A Little Love<br>For You</h1>
+      <p class="subtitle">Touch the heart to unlock your surprise</p>
+
+      <button class="heart-button" onclick="tapHeart()">
+        <span>♥</span>
+      </button>
+
+      <h2 id="counter">00 / 25</h2>
+      <div class="progress">
+        <div id="progressFill"></div>
+      </div>
+
+      <p class="bottom-note">Made with love ✨</p>
+    </div>
+  </section>
+
+  <!-- PAGE 2: BIRTHDAY REVEAL -->
+  <section class="page" id="page2">
+    <div class="luxury-card birthday-card">
+      <p class="eyebrow">TODAY IS ALL ABOUT YOU</p>
+      <div class="crown">♕</div>
+
+      <p class="birthday-small">The most beautiful wishes for</p>
+      <h1 class="birthday-title">Happy Birthday</h1>
+      <h2 class="name">Angry Bird</h2>
+
+      <div class="gold-line"></div>
+      <p class="subtitle">05 December · Your Special Day</p>
+      <div class="birthday-emoji">🎂 ✨ 💗</div>
+
+      <button onclick="goToPage(3)">Open Your Surprise →</button>
+    </div>
+  </section>
+
+  <!-- PAGE 3: SECRET MESSAGE -->
+  <section class="page" id="page3">
+    <div class="luxury-card">
+      <p class="eyebrow">A MESSAGE JUST FOR YOU</p>
+      <h1 class="serif">A Secret Letter</h1>
+      <p class="subtitle">Something special is waiting inside...</p>
+
+      <div class="envelope" id="envelope">
+        <div class="envelope-flap"></div>
+        <div class="letter">
+          <span>💌</span>
+          <p>For You</p>
+        </div>
+      </div>
+
+      <button id="revealButton" onclick="revealLetter()">
+        Open My Letter 💗
+      </button>
+
+      <div class="secret-message" id="secretMessage">
+        <h2>Dear Angry Bird 💗</h2>
+        <p>
+          You are a wonderful person.
+          May your special day be filled with
+          happiness, laughter and beautiful memories.
+          Keep shining and achieving your dreams.
+          Wishing you the best birthday ever! ✨
+        </p>
+      </div>
+
+      <button onclick="goToPage(4)">Next Surprise →</button>
+    </div>
+  </section>
+
+  <!-- PAGE 4: QR SURPRISE -->
+  <section class="page" id="page4">
+    <div class="luxury-card">
+      <p class="eyebrow">A HIDDEN SURPRISE</p>
+      <h1 class="serif">Scan The Magic</h1>
+      <p class="subtitle">A little QR surprise made for you</p>
+
+      <div class="qr-frame">
+        <img src="qr-code.webp" alt="Your special QR code">
+      </div>
+
+      <p class="qr-caption">A special memory is waiting ✨</p>
+
+      <button onclick="goToPage(5)">Final Surprise →</button>
+    </div>
+  </section>
+
+  <!-- PAGE 5: FINAL EMOTION -->
+  <section class="page" id="page5">
+    <div class="luxury-card final-card">
+      <p class="eyebrow">WITH WARMEST WISHES</p>
+
+      <div class="flower-heart">💗</div>
+
+      <h1 class="serif">A Beautiful Soul</h1>
+      <h2 class="name">Angry Bird</h2>
+
+      <div class="gold-line"></div>
+
+      <p class="final-message">
+        May your life always be filled with
+        beautiful moments, endless happiness
+        and wonderful opportunities.
+
+        Keep smiling, keep dreaming
+        and keep shining.
+
+        Happy Birthday! 💗
+      </p>
+
+      <div class="signature">With Best Wishes ✨</div>
+
+      <button onclick="location.reload()">Replay Your Surprise ↻</button>
+    </div>
+  </section>
+
+  <script src="script.js"></script>
+</body>
+</html>
